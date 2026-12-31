@@ -22,7 +22,7 @@ const MENU = [
  ["Maxipizzeta","22.000",`Pollo, chorizo, butifarra, jamón, ${piz}`],
  ["Pizzeta Loca","25.000",`Pollo, cerdo, chorizo, butifarra, jamón, ${piz}`]]],
 ["Perros", [
- ["Perro Sencillo","7.000"],
+ ["Perro Normal","7.000"],
  ["Perra","12.000","Salchicha, verduras, salsa, papa ripio, jamón, queso mozzarella, papas a la francesa."],
  ["Perro Hawaiano","14.000","Salchicha, piña trocitos, verduras, salsas, papita perro, papas a la francesa con salsas y queso costeño."],
  ["Perro Especial","15.000","Salchicha, butifarra, chorizo, verduras, salsas, papita ripio, jamón, queso costeño, papas a la francesa con salsas y queso costeño."],
@@ -31,7 +31,7 @@ const MENU = [
  ["Perra Aser","15.000","Salchicha, verduras, salsas, papita ripio, jamón, queso mozzarella, tocineta, papas a la francesa con chorizo, salsas y queso costeño."],
  ["Perro Aser","18.000","Pechuga, butifarra, maíz, verduras, salsas, papita ripio, jamón, queso doble crema, tocineta, papas a la francesa con chorizo, salsas y queso costeño."],
  ["Perro Ranchero","18.000",perro("Ranchera","doble crema")],
- ["Polli Perro","18.000",perro("Pechuga","mozzarella")],
+ ["Polliperro","18.000",perro("Pechuga","mozzarella")],
  ["Combiperro","19.000",perro("Pechuga, cerdo, chorizo, butifarra","mozzarella")]]],
 ["Micheladas", [["Tradicional","7.000"],["Mango","10.000"],["Maracuyá","10.000"],["Cereza","10.000"],["Fresa","10.000"],["Frutos Rojos","12.000"],["Maracumango","12.000"]]],
 ["Sándwiches", [
