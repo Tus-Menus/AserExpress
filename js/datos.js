@@ -22,7 +22,7 @@ const MENU = [
  ["Maxipizzeta","22.000",`Pollo, chorizo, butifarra, jamón, ${piz}`],
  ["Pizzeta Loca","25.000",`Pollo, cerdo, chorizo, butifarra, jamón, ${piz}`]]],
 ["Perros", [
- ["Perro Normal","7.000"],
+ ["Perro Sencillo","7.000"],
  ["Perra","12.000","Salchicha, verduras, salsa, papa ripio, jamón, queso mozzarella, papas a la francesa."],
  ["Perro Hawaiano","14.000","Salchicha, piña trocitos, verduras, salsas, papita perro, papas a la francesa con salsas y queso costeño."],
  ["Perro Especial","15.000","Salchicha, butifarra, chorizo, verduras, salsas, papita ripio, jamón, queso costeño, papas a la francesa con salsas y queso costeño."],
