@@ -11,7 +11,7 @@ const MENU = [
  ["Pizzeta Jamón","14.000","Jamón y queso."],
  ["Pizzeta Hawaiana","15.000","Jamón, queso y piña."],
  ["Pizzeta Bocadillo","15.000","Jamón, queso y bocadillo."],
- ["Pizzeta con Vegetales","15.000","Queso, pimentón, maíz, cebolla, tomate y champiñones, jamón."],
+ ["Pizzeta con Vegetales","16.000","Queso, pimentón, maíz, cebolla, tomate y champiñones, jamón."],
  ["Pizzeta Champiñón","16.000","Jamón, queso, champiñones, pimentón, cebolla y maíz."],
  ["Choripizzeta","16.000",`Chorizo, jamón, ${piz}`],
  ["Butipizzeta","16.000",`Butifarra, jamón, ${piz}`],
@@ -38,7 +38,6 @@ const MENU = [
  ["Sándwich Jamón y Queso","15.000",`Pan artesanal, doble jamón, doble queso mozzarella, tomate, cebolla, ${sand}`],
  ["Sándwich de Pollo","18.000",`Pan artesanal, pechuga, jamón, queso mozzarella, tomate, cebolla, ${sand}`],
  ["Sándwich Lomito","18.000",`Pan artesanal, lomito de cerdo, jamón, queso mozzarella, tomate, cebolla, ${sand}`]]],
-["Adiciones", [["Salsa Tártara","2.000"],["Chorizo","3.000"],["Ranchera","6.000"],["Salchicha","2.500"],["Maíz","3.000"],["Gratinado","5.000 / $6.000 / $7.000"],["Butifarra","3.000"],["Papas a la Francesa","6.000"],["Tocineta","5.000"]]],
 ["Salchipapas", [
  ["Salchipapa Normal","13.000","Salchicha, "+salchi],
  ["Butipapa","17.000","Butifarra, "+salchi],
@@ -50,8 +49,9 @@ const MENU = [
  ["Lomipapa","20.000","Cerdo, "+salchi]]],
 ["Combipapas", [
  ["Maxi Combi","25.000","Cerdo, pechuga, chorizo, butifarra, maíz, tocineta, "+salchi],
- ["Combipapas","20.000","Cerdo, pechuga, chorizo, butifarra, "+salchi],
+ ["Combipapa","20.000","Cerdo, pechuga, chorizo, butifarra, "+salchi],
  ["Combipapa","30.000"],
+ ["Combipapa","38.000"],
  ["Megacombi","48.000"],
  ["Extracombi Familiar","58.000"]]],
 ["Desgranados", [
@@ -66,5 +66,6 @@ const MENU = [
  ["Hamburguesa de Pollo","18.000","Pan artesanal, pechuga, jamón, queso mozzarella, "+ham],
  ["Hamburguesa Doble Carne","24.000","Pan artesanal, carne casera, jamón, queso mozzarella, tocineta, "+ham],
  ["Hamburguesa Mixta","24.000","Pan artesanal, carne casera, pechuga, jamón, queso mozzarella, tocineta, salsas, lechuga crespa, tomate, cebolla, papas a la francesa con queso costeño."],
- ["Hamburguesa Especial","29.000","Pan artesanal, carne casera, jamón, queso mozzarella, tocineta, papas a la francesa con salchicha, chorizo, butifarra, salsas y queso costeño."]]]
+ ["Hamburguesa Especial","29.000","Pan artesanal, carne casera, jamón, queso mozzarella, tocineta, papas a la francesa con salchicha, chorizo, butifarra, salsas y queso costeño."]]],
+["Adiciones", [["Salsa Tártara","2.000"],["Chorizo","3.000"],["Ranchera","6.000"],["Salchicha","2.500"],["Maíz","3.000"],["Gratinado","5.000 / $6.000 / $7.000"],["Butifarra","3.000"],["Papas a la Francesa","6.000"],["Tocineta","5.000"]]]
 ];
